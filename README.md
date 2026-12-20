@@ -19,5 +19,4 @@ LabLedger is a MERN stack web application designed to manage laboratory equipmen
 - Database: MongoDB
 - Styling: CSS
 - API Testing: Postman
-
-**Project Status:** Initial Setup
+**Project Status:** Initial Setup 

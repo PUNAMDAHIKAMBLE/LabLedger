@@ -1,0 +1,10 @@
+{
+  "name": "labledger-backend",
+  "version": "1.0.0",
+  "description": "Backend for LabLedger - Smart Campus Laboratory Management System",
+  "main": "src/index.js",
+  "scripts": {
+  },
+  "dependencies": {
+  }
+}

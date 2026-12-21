@@ -1,0 +1,130 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #101713;
+  color: #f2f5f2;
+}
+
+button, input {
+  font: inherit;
+}
+
+.auth-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 25px;
+  background: radial-gradient(circle at top, #20382b, #101713 65%);
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 430px;
+  background: #1a2520;
+  border: 1px solid #34483b;
+  padding: 35px;
+  border-radius: 15px;
+  box-shadow: 0 15px 45px #0008;
+}
+
+.brand-icon {
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  background: #24a36a;
+  border-radius: 12px;
+  font-size: 26px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.auth-card h1 {
+  font-size: 28px;
+}
+
+.subtitle, .description {
+  color: #aab8ae;
+  font-size: 13px;
+  margin-top: 8px;
+}
+
+.auth-card h2 {
+  margin-top: 32px;
+  font-size: 22px;
+}
+
+.auth-card form {
+  display: flex;
+  flex-direction: column;
+  margin-top: 25px;
+  gap: 12px;
+}
+
+.auth-card label {
+  font-size: 13px;
+  color: #d5dfd8;
+}
+
+.auth-card input {
+  padding: 13px;
+  border: 1px solid #405448;
+  border-radius: 7px;
+  background: #111b15;
+  color: white;
+  outline: none;
+  margin-bottom: 8px;
+}
+
+.auth-card input:focus {
+  border-color: #24a36a;
+}
+
+.auth-card button {
+  padding: 14px;
+  background: #24a36a;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.auth-card button:hover {
+  background: #188653;
+}
+
+.auth-card button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.auth-footer {
+  text-align: center;
+  font-size: 13px;
+  color: #aab8ae;
+  margin-top: 25px;
+}
+
+.auth-footer a {
+  color: #42d58d;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.error-message {
+  background: #512323;
+  color: #ffbaba;
+  padding: 12px;
+  border-radius: 7px;
+  margin-top: 15px;
+  font-size: 13px;
+}
